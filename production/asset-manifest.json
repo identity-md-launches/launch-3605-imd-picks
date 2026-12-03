@@ -1,0 +1,27 @@
+{
+  "website": {
+    "url": "https://imdpicks.com/",
+    "captureDate": "2026-12-03",
+    "captures": ["sources/site/home-full.jpg", "sources/site/connect-full.jpg", "sources/site/sports-full.jpg", "sources/site/selected-full.jpg"]
+  },
+  "report": {
+    "ipfsUri": "ipfs://bafybeidvntoovz36fkyioog537g2y2iq46sbeg76elob4peem2undkczze/result.json",
+    "resultHashKeccak256": "0x35852fdcedb503a090e5cef4cfdeca3106695ccbbacec9f8375d490f71dc013a",
+    "requestId": "0x4aaf9c9d63e82eff53e0533754094f72645a321250575c67420c68caaee61f5b",
+    "files": ["sources/report/real-report.json", "sources/report/real-report.md", "sources/report/real-report-data.json"]
+  },
+  "generatedSportsVideo": {
+    "model": "bytedance/seedance-1-lite",
+    "predictions": {
+      "ufc": "tgv2p7and9rmt0d2771sgrh0ag",
+      "hockey": "03avhsbp25rmw0d276qa6jmy8r",
+      "volleyball": "w0pszs0ajnrmr0d276qsvadqxg",
+      "soccer": "zp6cbaz03srmy0d276r8gp9vp8",
+      "tennis": "2fbt21j25drmr0d276rbvpaw0m",
+      "americanFootball": "95v5bbg54drmr0d2772azfa0f4"
+    }
+  },
+  "score": {"model": "minimax/music-2.6", "prediction": "55g3app6zhrmr0d276tvh4gaqg"},
+  "stadiumEffects": {"model": "stability-ai/stable-audio-2.5", "prediction": "xs9cm6kn45rmr0d2770a9acyt0"},
+  "narration": {"model": "minimax/speech-02-hd", "language": "English"}
+}
